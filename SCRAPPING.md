@@ -1,5 +1,4 @@
 **access.manifest/?/dredgereconomy/**
-
 This is a listing of all info relating to Scrapping. The list may change at any time.
 
 ### OBTAINING SCRAP:
