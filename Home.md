@@ -2,7 +2,7 @@ Welcome to the Teraphobia Wiki. This page links to all other pages and can be ac
 
 ***
 
-### DATABASE
+### 
 A collection of paragraph-form lore snippets. They give general details of the setting.
 ### RESOURCES
 A collection of important campaign resources. Includes all sourcebook materials, digital files, tutorials, and other tools.
