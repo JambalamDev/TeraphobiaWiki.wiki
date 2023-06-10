@@ -1,4 +1,5 @@
 **access.manifest/?/dredgereconomy/**
+
 This is a listing of all info relating to Scrapping. The list may change at any time.
 
 ### OBTAINING SCRAP:
@@ -24,11 +25,11 @@ Scrap is used to build gear, weapons, frames, etc. However, repairs are separate
 * Exotic: 15 scrap, 4 TC
 
 ### WEAPONS:
-Archaic: 2 scrap
-Light: 3 scrap
-Medium: 5 scrap
-Heavy: 8 scrap
-Exotic: 12 scrap, 2 TC
+* Archaic: 2 scrap
+* Light: 3 scrap
+* Medium: 5 scrap
+* Heavy: 8 scrap
+* Exotic: 12 scrap, 2 TC
 
 ### GEAR:
 All: 1-3 scrap
