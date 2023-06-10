@@ -4,13 +4,13 @@ This is a listing of all info relating to Scrapping. The list may change at any 
 
 ***
 
-# SCAVENGERS:
+## SCAVENGERS:
 After the events of the Pulse, rig-oriented salvage missions began relatively quickly to reobtain incredulously important assets. Within a few years, the term dredging shifted from mainly utilizing ships and shoreline crafts to the modern definition; using specialized rigs to salvage wreckage lost at sea. With the newfound industry, of course, closely followed unsanctioned activity. Some began to freelance, mostly due to the thrill and high potential profit of the job. Others took a more illegal approach and began to dredge in order to sell salvage on the black market, steal info and ransom important company assets, and so forth.
 
-# LEGALITIES:
+## LEGALITIES:
 Legally speaking, anything found that does not have an identifiable owner is free for salvaging. Any salvage taken without attempts to contact an identifiable owner will be met with theft charges. Along with that, if the true owner of an item which has no discernable identifiers of ownership were to have proof of ownership, the dredger or current holder would be legally required to return the item or compensate for its value if it were destroyed.
 
-# MARKETING:
+## MARKETING:
 Scavenging is basically the tip a dredger gets while on the job, as anything they salvage unrelated to the mission asset is not confiscated by the hiring company, of course laws still applying. While the exact prices cannot be quantified in a short and comprehensible way, the general “types” of salvage can be described in a list.
 
 ***
