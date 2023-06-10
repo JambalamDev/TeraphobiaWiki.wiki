@@ -52,7 +52,7 @@ Scrap is used to build gear, weapons, frames, etc. However, repairs are separate
 * Size 2: 22 scrap
 * Size 3: 30 scrap
 
-###CORE BONUSES:
+### CORE BONUSES:
 * All: 10 scrap
 
 ### MECH WEAPONS:
