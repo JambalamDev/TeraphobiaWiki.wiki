@@ -1,13 +1,21 @@
 Welcome to the Teraphobia Wiki. This page links to all other pages and can be accessed at any time via the Home button.
 
+***
+
 ### DATABASE
 A collection of paragraph-form lore snippets. They give general details of the setting.
+### RESOURCES
+A collection of important campaign resources. Includes all sourcebook materials, digital files, tutorials, and other tools.
+
+***
 
 # HOUSE RULES:
 ### HOUSE RULES
 Real-life rules for my table. These are really important.
 ### RULE OVERRIDES
 Edits to existing Lancer rules.
+
+***
 
 # HOMEBREW SCRAPPING SYSTEM:
 ### SCRAPPING RULES
