@@ -1,4 +1,4 @@
-access.manifest/?/dredgereconomy:
+**access.manifest/?/dredgereconomy:**
 This is a listing of all info relating to Scrapping. The list may change at any time.
 
 ### OBTAINING SCRAP:
@@ -16,12 +16,12 @@ Scrap is used to build gear, weapons, frames, etc. However, repairs are separate
 # <<< PILOT ITEMS >>>
 
 ### HARDSUITS:
-Light: 5 scrap
-Assault: 8 scrap
-Heavy: 10 scrap
-Mobility: 7 scrap
-Stealth: 6 scrap
-Exotic: 15 scrap, 4 TC
+* Light: 5 scrap
+* Assault: 8 scrap
+* Heavy: 10 scrap
+* Mobility: 7 scrap
+* Stealth: 6 scrap
+* Exotic: 15 scrap, 4 TC
 
 ### WEAPONS:
 Archaic: 2 scrap
