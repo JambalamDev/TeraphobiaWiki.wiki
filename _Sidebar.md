@@ -6,7 +6,7 @@
 
 **RULES**
 * [HOUSE RULES](https://github.com/JambalamDev/TeraphobiaWiki/wiki/HOUSE-RULES)
-* [RULE OVERRIDES](https://github.com/JambalamDev/TeraphobiaWiki/wiki/OVERRIDES)
+* [RULE OVERRIDES](https://github.com/JambalamDev/TeraphobiaWiki/wiki/RULE-OVERRIDES)
 
 **HOMEBREW**
 * [SCRAPPING](https://github.com/JambalamDev/TeraphobiaWiki/wiki/SCRAPPING)
