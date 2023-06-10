@@ -2,6 +2,7 @@
 
 This is a listing of all info relating to Scrapping. The list may change at any time.
 
+***
 
 ### OBTAINING SCRAP:
 Scrap can be obtained from a few general sources, those being scavenging, dismantling, or through transactions. Throughout your subaquatic journeys, you will discover plenty of wrecked vessels and buildings. Any mech can scavenge the wrecks for scrap or transcendental component.
@@ -15,7 +16,6 @@ Any item you are in possession of can be dismantled into its equivalent in scrap
 
 ### USING SCRAP:
 Scrap is used to build gear, weapons, frames, etc. However, repairs are separate and do not require scrap. This list generally states how much scrap is required for each type of item, but this can be changed at any time. No physical items under Reserves require scrap, and any gear with limited systems does not constantly require scrap to rebuild, as soon as it is made and equipped it can be refreshed via normal means.
-
 
 ***
 
