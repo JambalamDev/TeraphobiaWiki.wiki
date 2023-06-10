@@ -86,4 +86,6 @@ All items obtained have a chance of containing TC, regardless of the source. Any
 * Mech Items (Excluding Systems): 2-3 TC
 * Mech Systems: 1-2 TC
 
+***
+
 All items on this list are not completely fixed numbers. They can be changed at any time depending on both the situation and the specifics of the item itself. Also note, ALL exotic gear is uncraftable. The TC listed beside exotics is the amount gained from dismantling them.
