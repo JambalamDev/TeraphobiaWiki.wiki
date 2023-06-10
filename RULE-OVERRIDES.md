@@ -4,7 +4,7 @@ This is a listing of all edited rules that take effect in this game. The list ma
 # LICENSING:
 Pretty much any item, regardless of license, will be available to purchase. Keep in mind, licenses are actual in-game things. You can only legally own mech items within that license, so law-abiding shops won’t willingly sell you things outside of your license. License levels will be awarded by your superiors after a longer amount of experience than base lancer rules. Licenses cannot be forged, so don’t try it.
 
-You will not immediately have access to any items unlocked via licenses, other than your starting equipment of course. All items require scrap to be built. Scrap can be obtained in many ways: scavenging, stealing, transactions, etc. All items will have universal scrap costs depending mostly on size or power, however extremely special or powerful items may require a rare material. All info on the scrapping system can be found in [Scrapping](https://slimwiki.com/teraphobia-wiki/home).
+You will not immediately have access to any items unlocked via licenses, other than your starting equipment of course. All items require scrap to be built. Scrap can be obtained in many ways: scavenging, stealing, transactions, etc. All items will have universal scrap costs depending mostly on size or power, however extremely special or powerful items may require a rare material. All info on the scrapping system can be found in Scrapping.
 Homebrew gear, systems, etc. must be approved by me, however you will need to buy their blueprints separately and build them yourself. Costs will be determined case to case.
 
 # UNDERWATER RULES:
