@@ -65,6 +65,8 @@ While doing work for FoxCORP, you will be making one thousand dollars an hour. Y
 * Tech: $10,000 - $50,000 (varies depending on the upgrade)
 * Exotic: $100,000 - $500,000
 
+***
+
 # <<< RESERVES >>>
 ### BONUSES:
 * Skill Point: $1,000 - $5,000
@@ -118,6 +120,8 @@ While doing work for FoxCORP, you will be making one thousand dollars an hour. Y
 * Hot-Load Ammunition: $5,000 - $10,000
 * Recon Drone: $2,000 - $10,000
 * Sniper Team: $5,000 - $10,000
+
+***
 
 # <<< MISCELLANEOUS RESOURCES >>>
 ### RAW RESOURCES:
